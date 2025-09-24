@@ -3,6 +3,7 @@ import Header from "./Header";
 import Hero from "./Hero";
 import About from "./About";
 import Experience from "./Experience";
+import Projects from "./Projects";
 import Skills from "./Skills";
 import Education from "./Education";
 import Contact from "./Contact";
@@ -15,6 +16,7 @@ const Portfolio = () => {
       <Hero />
       <About />
       <Experience />
+      <Projects />
       <Skills />
       <Education />
       <Contact />
