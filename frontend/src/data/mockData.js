@@ -112,5 +112,88 @@ export const portfolioData = {
   languages: [
     { language: "English", level: "Advanced" },
     { language: "Azerbaijan", level: "Native" }
+  ],
+
+  projects: [
+    {
+      id: 1,
+      title: "Contact Home App",
+      description: "Modern contact management application built with React, featuring clean UI and responsive design for managing personal and business contacts.",
+      technologies: ["React", "JavaScript", "CSS"],
+      liveUrl: "https://kontakt-home-front.vercel.app/",
+      image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 2,
+      title: "Millionaire Quiz Game",
+      description: "Interactive quiz game inspired by 'Who Wants to Be a Millionaire' built with React, featuring multiple choice questions and game progression.",
+      technologies: ["React", "JavaScript", "Game Logic"],
+      liveUrl: "https://millionaire-react.netlify.app/",
+      image: "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 3,
+      title: "Registration UI Interface",
+      description: "Clean and modern user registration interface with form validation, responsive design, and smooth user experience.",
+      technologies: ["React", "CSS", "Form Validation"],
+      liveUrl: "https://register-ui.netlify.app/",
+      image: "https://images.unsplash.com/photo-1586953983027-d7508a64f4bb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 4,
+      title: "Food Delivery Clone",
+      description: "Full-featured food delivery application clone with menu browsing, cart functionality, and modern restaurant interface design.",
+      technologies: ["React", "JavaScript", "CSS", "UI/UX"],
+      liveUrl: "https://food-clone.netlify.app/",
+      image: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 5,
+      title: "One Point Business Clone",
+      description: "Professional business website clone featuring modern layout, responsive design, and clean corporate interface.",
+      technologies: ["React", "CSS", "Responsive Design"],
+      liveUrl: "https://one-point-clone.netlify.app/",
+      image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 6,
+      title: "Netflix Clone",
+      description: "Full-stack Netflix clone built with Next.js, featuring movie browsing, user authentication, and streaming interface design.",
+      technologies: ["Next.js", "React", "CSS", "Authentication"],
+      liveUrl: "https://next-js-netflix-clone-git-master-elsens-projects.vercel.app/",
+      image: "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 7,
+      title: "E-commerce Application",
+      description: "Complete e-commerce solution with product catalog, shopping cart, user authentication, and payment integration.",
+      technologies: ["React", "JavaScript", "E-commerce", "Payment"],
+      liveUrl: "https://react-ecommerce-app-01.netlify.app/",
+      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 8,
+      title: "Apple Catching Game",
+      description: "Interactive JavaScript game featuring apple catching mechanics, score tracking, and engaging gameplay elements.",
+      technologies: ["JavaScript", "HTML5 Canvas", "Game Development"],
+      liveUrl: "https://js-apple-game.netlify.app/",
+      image: "https://images.unsplash.com/photo-1567731714922-31b0170fbe5b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 9,
+      title: "JavaScript Calculator",
+      description: "Functional calculator application built with vanilla JavaScript, featuring all basic mathematical operations and clean design.",
+      technologies: ["JavaScript", "HTML", "CSS", "Math Logic"],
+      liveUrl: "https://calculator-javascript-01.netlify.app/",
+      image: "https://images.unsplash.com/photo-1587145820266-a5951ee6f620?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    },
+    {
+      id: 10,
+      title: "JavaScript Learning Hub",
+      description: "Educational platform providing comprehensive JavaScript tutorials, examples, and interactive learning resources.",
+      technologies: ["JavaScript", "HTML", "CSS", "Educational Content"],
+      liveUrl: "https://javascript-info.netlify.app/",
+      image: "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+    }
   ]
 };
