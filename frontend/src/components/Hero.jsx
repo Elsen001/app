@@ -46,10 +46,10 @@ const Hero = () => {
             </Button>
             <Button 
               variant="outline" 
-              onClick={() => scrollToSection('experience')}
+              onClick={() => scrollToSection('projects')}
               className="px-8 py-3 text-lg border-blue-600 text-blue-600 hover:bg-blue-50"
             >
-              View My Work
+              View My Projects
             </Button>
           </div>
 
